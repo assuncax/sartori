@@ -1,0 +1,29 @@
+COMO ADICIONAR AS FOTOS DO INSTAGRAM
+=====================================
+
+Salve as fotos do Instagram da Brenda (toque longo na foto > Salvar, ou
+print) e coloque NESTA pasta com EXATAMENTE estes nomes:
+
+  hero.jpg        -> foto principal grande do topo (de preferência na vertical/retrato,
+                     boa qualidade, com espaço para o texto à esquerda)
+  sobre.jpeg       -> foto da Brenda (retrato) para a seção "Sobre mim"
+  galeria-1.jpeg   -> foto de trabalho/resultado 1
+  galeria-2.jpeg   -> foto de trabalho/resultado 2
+  galeria-3.jpeg   -> foto de trabalho/resultado 3
+  galeria-4.jpeg   -> foto de trabalho/resultado 4
+  galeria-5.jpeg   -> foto de trabalho/resultado 5
+  galeria-6.jpeg   -> foto de trabalho/resultado 6
+
+DICAS
+-----
+- Pode ser .jpeg ou .png, mas mantenha o NOME do arquivo igual ao da lista
+  (se usar .png, troque a extensão no index.html também).
+- Enquanto a foto não existir, o site mostra um espaço listrado com o nome do
+  arquivo que falta — assim fica fácil saber o que colocar.
+- Galeria fica melhor com fotos quadradas (1:1). hero e sobre ficam melhores
+  na vertical (retrato).
+- Comprima as imagens (ex: site tinypng.com) para o site carregar rápido.
+
+OBS.: Não foi possível baixar as fotos automaticamente do Instagram porque a
+plataforma exige login e bloqueia downloads por ferramentas. Por isso as fotos
+precisam ser salvas e coladas aqui manualmente — leva poucos minutos.

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dra. Brenda Sartori — Nanoblading & Estética Avançada</title>
+  <meta name="description" content="Dra. Brenda Sartori — Nanoblading, estética facial avançada e cuidados com a pele. Realce sua beleza natural com técnica, segurança e sofisticação." />
+
+  <!-- ====== OPEN GRAPH (compartilhamento em redes sociais) ====== -->
+  <meta property="og:title" content="Dra. Brenda Sartori — Nanoblading & Estética Avançada" />
+  <meta property="og:description" content="Realce sua beleza natural com técnica, segurança e sofisticação." />
+  <meta property="og:image" content="imagens/hero.jpg" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVEGAÇÃO ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand">
+        <span class="brand__name">Brenda Sartori</span>
+        <span class="brand__sub">Estética Avançada</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#inicio" class="nav__link">Início</a>
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#servicos" class="nav__link">Serviços</a>
+        <a href="#galeria" class="nav__link">Galeria</a>
+        <a href="#contato" class="nav__link">Contato</a>
+        <a href="#contato" class="btn btn--small nav__cta">Agendar</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero__media">
+      <!-- TROCAR: coloque a foto principal em imagens/hero.jpg -->
+      <img src="imagens/hero.jpg" alt="Dra. Brenda Sartori" class="hero__img"
+           onerror="this.classList.add('img-missing'); this.alt='Adicione imagens/hero.jpg';" />
+    </div>
+    <div class="hero__overlay"></div>
+
+    <div class="container hero__content">
+      <p class="hero__eyebrow">Nanoblading · Estética Avançada</p>
+      <h1 class="hero__title">Realce a sua<br><em>beleza natural</em></h1>
+      <p class="hero__text">
+        Procedimentos faciais com técnica, segurança e um olhar atento aos
+        detalhes. Cuidado personalizado para você se sentir confiante todos os dias.
+      </p>
+      <div class="hero__actions">
+        <a href="#contato" class="btn btn--gold">Agendar avaliação</a>
+        <a href="#servicos" class="btn btn--ghost">Ver serviços</a>
+      </div>
+    </div>
+
+    <a href="#sobre" class="hero__scroll" aria-label="Rolar para baixo">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ SOBRE ============ -->
+  <section class="sobre section" id="sobre">
+    <div class="container sobre__grid">
+      <div class="sobre__media reveal">
+        <!-- TROCAR: foto da profissional em imagens/sobre.jpeg -->
+        <img src="imagens/sobre.jpeg" alt="Dra. Brenda Sartori em atendimento"
+             onerror="this.classList.add('img-missing'); this.alt='Adicione imagens/sobre.jpeg';" />
+      </div>
+
+      <div class="sobre__text reveal">
+        <p class="eyebrow">Sobre mim</p>
+        <h2 class="section__title">Dra. Brenda Sartori</h2>
+        <p>
+          Especialista em <strong>nanoblading</strong> e estética facial avançada,
+          dedico cada atendimento a entender o que faz sentido para você. Acredito
+          que beleza é também bem-estar — e que o melhor resultado é aquele que
+          parece natural.
+        </p>
+        <p>
+          Trabalho com protocolos seguros, produtos de alta qualidade e um ambiente
+          acolhedor, para que cada visita seja uma experiência tranquila e
+          transformadora.
+        </p>
+        <!-- TROCAR: ajuste o texto acima com a bio real da Brenda -->
+
+        <ul class="sobre__list">
+          <li>Atendimento individual e personalizado</li>
+          <li>Materiais descartáveis e protocolos de biossegurança</li>
+          <li>Avaliação antes de cada procedimento</li>
+        </ul>
+
+        <a href="#contato" class="btn btn--dark">Quero ser atendida</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVIÇOS ============ -->
+  <section class="servicos section section--cream" id="servicos">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">O que eu faço</p>
+        <h2 class="section__title">Serviços</h2>
+        <p class="section__lead">
+          Procedimentos pensados para realçar a sua beleza com naturalidade e segurança.
+        </p>
+      </div>
+
+      <div class="servicos__grid">
+        <article class="card reveal">
+          <div class="card__icon">✦</div>
+          <h3 class="card__title">Nanoblading &amp; Sobrancelhas</h3>
+          <p class="card__text">
+            Micropigmentação fio a fio ultrafina que desenha sobrancelhas
+            simétricas e naturais, valorizando o seu olhar.
+          </p>
+          <a href="#contato" class="card__link">Agendar →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">❀</div>
+          <h3 class="card__title">Limpeza de Pele &amp; Skincare</h3>
+          <p class="card__text">
+            Limpeza profunda, hidratação e protocolos de cuidado para uma pele
+            mais saudável, luminosa e equilibrada.
+          </p>
+          <a href="#contato" class="card__link">Agendar →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">◇</div>
+          <h3 class="card__title">Estética Facial Avançada</h3>
+          <p class="card__text">
+            Peelings, microagulhamento e protocolos avançados para renovação,
+            firmeza e viço, com resultados visíveis.
+          </p>
+          <a href="#contato" class="card__link">Agendar →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERIA ============ -->
+  <section class="galeria section" id="galeria">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Resultados &amp; bastidores</p>
+        <h2 class="section__title">Galeria</h2>
+        <p class="section__lead">
+          Acompanhe trabalhos e novidades no Instagram
+          <a href="https://www.instagram.com/dra.brendasartori" target="_blank" rel="noopener">@dra.brendasartori</a>.
+        </p>
+      </div>
+
+      <!-- TROCAR: salve as fotos do Instagram em imagens/galeria-1.jpeg ... galeria-6.jpeg -->
+      <div class="galeria__grid">
+        <a class="galeria__item reveal" href="https://www.instagram.com/dra.brendasartori" target="_blank" rel="noopener">
+          <img src="imagens/galeria-1.jpeg" alt="Trabalho 1" onerror="this.classList.add('img-missing'); this.alt='imagens/galeria-1.jpeg';" />
+        </a>
+        <a class="galeria__item reveal" href="https://www.instagram.com/dra.brendasartori" target="_blank" rel="noopener">
+          <img src="imagens/galeria-2.jpeg" alt="Trabalho 2" onerror="this.classList.add('img-missing'); this.alt='imagens/galeria-2.jpeg';" />
+        </a>
+        <a class="galeria__item reveal" href="https://www.instagram.com/dra.brendasartori" target="_blank" rel="noopener">
+          <img src="imagens/galeria-3.jpeg" alt="Trabalho 3" onerror="this.classList.add('img-missing'); this.alt='imagens/galeria-3.jpeg';" />
+        </a>
+        <a class="galeria__item reveal" href="https://www.instagram.com/dra.brendasartori" target="_blank" rel="noopener">
+          <img src="imagens/galeria-4.jpeg" alt="Trabalho 4" onerror="this.classList.add('img-missing'); this.alt='imagens/galeria-4.jpeg';" />
+        </a>
+        <a class="galeria__item reveal" href="https://www.instagram.com/dra.brendasartori" target="_blank" rel="noopener">
+          <img src="imagens/galeria-5.jpeg" alt="Trabalho 5" onerror="this.classList.add('img-missing'); this.alt='imagens/galeria-5.jpeg';" />
+        </a>
+        <a class="galeria__item reveal" href="https://www.instagram.com/dra.brendasartori" target="_blank" rel="noopener">
+          <img src="imagens/galeria-6.jpeg" alt="Trabalho 6" onerror="this.classList.add('img-missing'); this.alt='imagens/galeria-6.jpeg';" />
+        </a>
+      </div>
+
+      <div class="galeria__cta reveal">
+        <a href="https://www.instagram.com/dra.brendasartori" target="_blank" rel="noopener" class="btn btn--ghost">
+          Ver mais no Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+  <section class="depo section section--dark">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow eyebrow--light">Quem confia</p>
+        <h2 class="section__title section__title--light">Depoimentos</h2>
+      </div>
+
+      <div class="depo__grid">
+        <!-- TROCAR: substitua pelos depoimentos reais das clientes -->
+        <figure class="depo__card reveal">
+          <blockquote>"Atendimento impecável e resultado super natural. Saí me sentindo outra pessoa!"</blockquote>
+          <figcaption>— Cliente satisfeita</figcaption>
+        </figure>
+        <figure class="depo__card reveal">
+          <blockquote>"A Brenda é cuidadosa em cada detalhe. Minhas sobrancelhas ficaram perfeitas."</blockquote>
+          <figcaption>— Cliente satisfeita</figcaption>
+        </figure>
+        <figure class="depo__card reveal">
+          <blockquote>"Ambiente acolhedor e profissional. Recomendo de olhos fechados."</blockquote>
+          <figcaption>— Cliente satisfeita</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
+  <section class="contato section section--cream" id="contato">
+    <div class="container contato__grid">
+      <div class="contato__info reveal">
+        <p class="eyebrow">Vamos conversar</p>
+        <h2 class="section__title">Agende seu horário</h2>
+        <p class="section__lead">
+          Entre em contato pelo canal de sua preferência. Será um prazer cuidar de você.
+        </p>
+
+        <ul class="contato__list">
+          <!-- TROCAR: 55DDDNUMERO  →  ex: 5544999999999 (sem espaços/traços) -->
+          <li>
+            <a href="https://wa.me/5519984508811?text=Ol%C3%A1%20Brenda!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">
+              <span class="contato__ico">📱</span>
+              <span><strong>WhatsApp</strong><br>(19) 98450-8811</span>
+            </a>
+          </li>
+          <li>
+            <a href="tel:+5519984508811">
+              <span class="contato__ico">☎️</span>
+              <span><strong>Telefone</strong><br>(19) 98450-8811</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/dra.brendasartori" target="_blank" rel="noopener">
+              <span class="contato__ico">📷</span>
+              <span><strong>Instagram</strong><br>@dra.brendasartori</span>
+            </a>
+          </li>
+          <li>
+            <!-- TROCAR: endereço/cidade do atendimento -->
+            <span class="contato__static">
+              <span class="contato__ico">📍</span>
+              <span><strong>Localização</strong><br>Americana, SP — atendimento com hora marcada</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Formulário: envia via WhatsApp (não precisa de servidor) -->
+      <form class="contato__form reveal" id="contatoForm">
+        <h3 class="contato__form-title">Envie uma mensagem</h3>
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+        </div>
+        <div class="field">
+          <label for="telefone">Telefone / WhatsApp</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required />
+        </div>
+        <div class="field">
+          <label for="servico">Serviço de interesse</label>
+          <select id="servico" name="servico">
+            <option>Nanoblading / Sobrancelhas</option>
+            <option>Limpeza de pele / Skincare</option>
+            <option>Estética facial avançada</option>
+            <option>Outro / Avaliação</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco do que você procura..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--gold btn--block">Enviar pelo WhatsApp</button>
+        <p class="contato__form-note">Você será direcionada ao WhatsApp com a mensagem pronta.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__name">Brenda Sartori</span>
+        <span class="brand__sub">Nanoblading · Estética Avançada</span>
+      </div>
+      <nav class="footer__nav">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/dra.brendasartori" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="ano"></span> Dra. Brenda Sartori. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="https://wa.me/5519984508811?text=Ol%C3%A1%20Brenda!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+     class="wpp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.06c-.24.68-1.4 1.3-1.93 1.38-.49.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.15-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.16.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.29.14.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.68-.17 1.36z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
